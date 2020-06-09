@@ -19,7 +19,9 @@ The following are the screenshots of Cloudera Setup File and Oracle VirtualBox M
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-1/Screenshots/Screen%20Shot%202020-06-09%20at%205.11.28%20PM.png)
 
 •So, here in order to load the dataset Shakespeare.txt into hdfs we have used the command Hadoop fs -put /home/cloudera/Dowloads/Shakespeare.txt and then in order to append the second dataset word_list.txt to the first dataset we have used the command Hadoop fs -appendToFile /home/cloudera/Downloads/word_list.txt Shakespeare.txt.
+
 •In order to view the first and the last 5 lines of the merged dataset and store them in a file we have used the commands hadoop fs -cat shakespeare.txt | head -n 5 | hadoop fs -put - first5lines.txt and hadoop fs -cat shakespeare.txt | tail -n 5 | hadoop fs -put – last5lines.txt 
+
 •And all the three datasets are of the form .txt, the following command appends all .txt files and then the appended data is stored in a HDFS file outputfinalfile.txt
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-1/Screenshots/Screen%20Shot%202020-06-09%20at%203.27.43%20PM.png)
