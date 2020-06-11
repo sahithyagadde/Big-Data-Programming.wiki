@@ -3,7 +3,9 @@
 # Introduction:
 
 • Hadoop is an Apache open source framework which is written in Java and allows distributed processing of large datasets across clusters of computers using simple programming models.
+
 • MapReduce is a parallel programming model which runs on Hadoop for writing distributed applications devised at Google for efficient processing of large amounts of data (multi-terabyte datasets), on large clusters (thousands of nodes) of commodity hardware in a reliable, fault-tolerant manner.
+
 • Hadoop Distributed File System is a block-structured file system where each file is divided into blocks of a pre-determined size and these blocks are stored across a cluster of one or several machines. Apache Hadoop HDFS Architecture follows a Master/Slave Architecture, where a cluster comprises of a single NameNode (Master node) and all the other nodes are DataNodes (Slave nodes).
 
 # In Class Exercise:
