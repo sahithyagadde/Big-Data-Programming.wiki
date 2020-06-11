@@ -24,7 +24,7 @@ After executing our code without any errors, we need to export our project as a 
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-2/Documentation/Screen%20Shot%202020-06-11%20at%203.08.10%20PM.png)
 
-1.Counting the frequency of words in the given input with MapReduce algorithm.
+1. Counting the frequency of words in the given input with MapReduce algorithm.
 
 ### Code:
 
