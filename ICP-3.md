@@ -21,7 +21,7 @@ Then I have created a class with the name matrixmultiplication and entered my co
 
 ### Code:
 
-In the mapper class the input which we have given is divided into key value pairs and in the reducer class we have created two new arrays in which the values between which the multiplication is performed are being stored temporarily and the corresponding matrix multiplication output is stored in the specified output file.
+In the mapper class the input which we have given is divided into key value pairs and in the reducer class we have created two temporary arrays in which the  M matrix and N Matrix elements are stored and the multiplication is being performed on these elements and the corresponding matrix multiplication output is stored in the .
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-3/Documentation/Screen%20Shot%202020-06-16%20at%204.32.27%20PM.png)
 
