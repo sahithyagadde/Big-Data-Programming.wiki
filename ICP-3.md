@@ -21,7 +21,7 @@ Then I have created a class with the name matrixmultiplication and entered my co
 
 ### Code:
 
-In the mapper class the input which we have given is divided into key value pairs and in the reducer class we have created two temporary arrays in which the  M matrix and N Matrix elements are stored and the multiplication is being performed on these elements and the corresponding matrix multiplication output is stored in the .
+In the mapper class the input which we have given is divided into key value pairs and in the reducer class we have created two temporary arrays in which the  M matrix and N Matrix elements are stored and the multiplication is being performed on these elements and the corresponding matrix multiplication output is stored in a respective output file in the form of key value pairs where key contains the location of the element in matrix and value contains the product of two matrices .
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-3/Documentation/Screen%20Shot%202020-06-16%20at%204.32.27%20PM.png)
 
@@ -35,7 +35,7 @@ This is the input file which contains two matrices M and N.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-3/Documentation/Screen%20Shot%202020-06-16%20at%206.48.51%20PM.png)
 
-Using the command Hadoop jar jar filename inputfile outputfile we will execute the code which is present in the Jar file which considers input from the input file and stores the corresponding output in outputfile.
+Using the command Hadoop jar jar filename input file output file we will execute the code which is present in the Jar file which considers input from the input file and stores the corresponding output in output file.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-3/Documentation/Screen%20Shot%202020-06-16%20at%204.41.22%20PM.png)
 
