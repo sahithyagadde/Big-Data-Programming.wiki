@@ -63,11 +63,11 @@
 
 2.3
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-18%20at%2011.40.20%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-18%20at%2011.43.36%20PM.png)
 
 2.4
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-18%20at%2011.43.36%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-18%20at%2011.40.20%20PM.png)
 
 2.5
 
