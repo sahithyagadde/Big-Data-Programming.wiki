@@ -53,15 +53,25 @@
 
 ### Output:
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-17%20at%207.05.19%20PM.png)
+2.1
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-17%20at%207.05.47%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-18%20at%2011.31.10%20PM.png)
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-17%20at%207.07.58%20PM.png)
+2.2
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-17%20at%207.25.29%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-18%20at%2011.35.29%20PM.png)
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-17%20at%207.25.58%20PM.png)
+2.3
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-18%20at%2011.40.20%20PM.png)
+
+2.4
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-18%20at%2011.43.36%20PM.png)
+
+2.5
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-18%20at%2011.46.58%20PM.png)
 
 3. Create Hive Tables and Perform Queries for Use Case based on Movielens dataset which has 3 datasets as movies, users and ratings.
 
