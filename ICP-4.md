@@ -19,11 +19,19 @@
 
 ### Output:
 
+1.1
+
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-17%20at%206.24.30%20PM.png)
+
+1.2
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-17%20at%206.38.54%20PM.png)
 
+1.3
+
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-17%20at%206.41.45%20PM.png)
+
+1.4
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-17%20at%206.46.04%20PM.png)
 
@@ -54,6 +62,34 @@
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-17%20at%207.25.29%20PM.png)
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-17%20at%207.25.58%20PM.png)
+
+3. Create Hive Tables and Perform Queries for Use Case based on Movielens dataset which has 3 datasets as movies, users and ratings.
+
+3.1 Create tables for movies, rating and users; load them with data.
+
+3.2 For movies table : List all movies with genre of movie is “Action” and “Drama”.
+
+3.3 List movie ids of all movies with rating equal to 5.
+
+3.4 Find top 11 average rated "Action" movies with descending order of rating.
+
+### Commands:
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-18%20at%2010.43.28%20PM.png)
+
+### Output:
+
+3.2
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-17%20at%207.46.12%20PM.png)
+
+3.3
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-17%20at%207.47.57%20PM.png)
+
+3.4
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-4/Documentation/Screen%20Shot%202020-06-18%20at%2010.44.35%20PM.png)
 
 
 
