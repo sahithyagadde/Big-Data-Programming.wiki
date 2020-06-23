@@ -27,7 +27,7 @@ Now in order to display the table which is imported in the above step, we will u
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-5/Documentation/Screen%20Shot%202020-06-22%20at%207.50.15%20PM.png)
 
-In order to export a table from HDFS to DBMS first we will create an empty table in MySQL with the name tablename1 and then using the command "sqoop export --connect jdbc:mysql://localhost/mysql --username root --password cloudera --table tablename1 --export-dir tablename/part-m-00000"
+In order to export a table from HDFS to DBMS first we will create an empty table in MySQL with the name tablename1 and then using the command "sqoop export --connect jdbc:mysql://localhost/databasename --username root --password cloudera --table tablename1 --export-dir tablename/part-m-00000"
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-5/Documentation/Screen%20Shot%202020-06-22%20at%207.53.47%20PM.png)
 
@@ -39,7 +39,7 @@ By using the command "Select * from tablename1" we can view the data which is ex
 
 2. Create Hive Tables through HQL Script, Use Sqoop to export tables from hive to Relational Database.
 
-First using the command "sudo hive" we will open the hive shell and then, we will create a table in hive using the command " Create table tablename2 (columnname1, columnname2) row format delimited fields terminated by ',' lines terminated by '\n' stored as textfile;" and then we will load data which we have imported into HDFS in the previous steps into this table using the command "load data inpath '/user/cloudera/tablename/part-m-00000' into table tablename2;"
+First using the command "sudo hive" we will open the hive shell and then, we will create a table in hive using the command " Create table tablename2 (columnname1, columnname2) row format delimited fields terminated by ',' lines terminated by '\n' stored as textfile;" and then we will load data which we have imported into HDFS in the previous steps into this table using the command "load data inpath '/user/cloudera/tablename' into table tablename2;"
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-5/Documentation/Screen%20Shot%202020-06-22%20at%207.58.33%20PM.png)
 
