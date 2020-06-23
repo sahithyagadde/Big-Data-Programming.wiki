@@ -55,7 +55,7 @@ This is the screenshot of the data which is exported from hive and stored in an 
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-5/Documentation/Screen%20Shot%202020-06-22%20at%208.00.51%20PM.png)
 
-3. Choose one of the given dataset. Then create a table in SQL and import it into Hive and then write queries to perform word count, statistics and identifying pattern on the selected datset.
+3. Choose one of the given dataset. Then create a table in SQL and import it into Hive and then write queries to perform word count, statistics and identifying pattern on the selected dataset.
 
 Here, first we are creating a table in database with the name tablename4 and only one column data which is of type Character and then we are loading the dataset into this table using the command "load data local infile 'filepath' into table tablename4;"
 
