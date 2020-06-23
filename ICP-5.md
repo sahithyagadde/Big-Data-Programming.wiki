@@ -63,7 +63,7 @@ Here, first we are creating a table in database with the name tablename4 and onl
 
 Now using the command " sqoop import --connect jdbc:mysql://localhost/databasename --username root --password cloudera --table tablename4 -m 1 --hive-import --create-hive-table;" we will import the table from Database to Hive;
 
-https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-5/Documentation/Screen%20Shot%202020-06-22%20at%208.07.09%20PM.png
+:[](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-5/Documentation/Screen%20Shot%202020-06-22%20at%208.07.09%20PM.png)
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-5/Documentation/Screen%20Shot%202020-06-22%20at%208.05.47%20PM.png)
 
