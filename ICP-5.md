@@ -17,7 +17,7 @@ First, we will enter the MySQL shell using the commands "sudo service mysqld sta
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-5/Documentation/Screen%20Shot%202020-06-22%20at%207.47.17%20PM.png)
 
-Using the command "sqoop import --connect jdbc:mysql://localhost/db1 --username root --password cloudera--table tablename --m 1" we will import table from DBMS to HDFS.
+Using the command "sqoop import --connect jdbc:mysql://localhost/databasename --username root --password cloudera--table tablename --m 1" we will import table from DBMS to HDFS.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-5/Documentation/Screen%20Shot%202020-06-22%20at%207.48.59%20PM.png)
 
