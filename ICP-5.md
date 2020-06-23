@@ -79,4 +79,4 @@ Now in order to perform WordCount on the dataset we will use the command " Selec
 
 The Command which we have used for identifying pattern is "Select * from tablename4 where data like '%ed.%' limit 10;"
 
-https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-5/Documentation/Screen%20Shot%202020-06-22%20at%208.12.15%20PM.png
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-5/Documentation/Screen%20Shot%202020-06-22%20at%208.12.15%20PM.png)
