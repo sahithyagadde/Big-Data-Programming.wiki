@@ -71,27 +71,27 @@ A query to display the names of the movies which contain words rhyming to the wo
 
 i.
 
-https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.45.25%20PM.png
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.45.25%20PM.png)
 
 ii.
 
-https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.52.41%20PM.png
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.52.41%20PM.png)
 
 iii.
 
-https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.57.45%20PM.png
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.57.45%20PM.png)
 
 iv.
 
-https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.50.24%20PM.png
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.50.24%20PM.png)
 
 v.
 
-https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.59.09%20PM.png
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.59.09%20PM.png)
 
 vi.
 
-https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-25%20at%2012.16.54%20AM.png
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-25%20at%2012.16.54%20AM.png)
 
 
 
