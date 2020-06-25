@@ -31,6 +31,8 @@ This is the screenshot of solr webpage where we can add data to the collection.
 
 i. Keyword Matching
 
+This type of search is used when we want to search for a specific keyword in a field.
+
 A query to display all the movies which belongs to the genre 'Musical'. 
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%208.18.56%20PM.png)
@@ -41,23 +43,31 @@ A query to display all the movies which are directed by 'Michael Davis'.
 
 ii. Wildcard Matching
 
+This type of search is used when we want to search for any word that starts with a specified set of letters in a field.
+
 A query to display all the movie names which start with 'The'.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.12.42%20PM.png)
 
 iii. Proximity Matching
 
-A query to display all the names of the movies which contains words 'and', 'of'.
+Proximity Matching is used when we want to find the words or letters that are within a specific distance from one other. 
+
+A query to display all the names of the movies which contains words 'and', 'of' within a distance 4 from each other.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.16.15%20PM.png)
 
 iv. Range Searches
+
+Range Queries allows one to match documents whose field(s) values are between the lower and upper bound specified by the Range Query. Range Queries can be inclusive or exclusive of the upper and lower bounds. Sorting is done lexicographically.
 
 A query to display the movies which are released in between 2005-04-24 and 2006-11-30.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%208.11.42%20PM.png)
 
 v. Fuzzy logic
+
+Fuzzy searches discover terms that are similar to a specified term without necessarily being an exact match. 
 
 A query to display the names of the movies which contain words rhyming to the word 'Band'.
 
