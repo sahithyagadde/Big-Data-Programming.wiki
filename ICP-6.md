@@ -11,5 +11,97 @@
 * Range searches
 * Fuzzy logic
 
+### Configuration
+
+First we will create a config file with a predefined template using the command " solrctlconfig --create logs_config predefinedTemplate -p immutable=false " where logs_config is the name of the config file. Then we will generate a template of the  instance directory in the config file which we have created using the command "solrctl instancedir --generate $HOME/logs_config " and we will create a collection using "solrctl collection --create logNew2 -c logs_config" where logNew2 is the name of the collection. Then we will generate another instance directory for creating a schema config using the command "solrctl instancedir --generate  /tmp/films" and now we should edit the schema config file. With the command "gedit /tmp/films/conf/schema.xml" we can open the file schema.xml and add new fields. Now using the command "solrctl instancedir --create films /tmp/films" we will push a copy of the instance directory from the local file system to the solrcloud. And then we will create a new collection "solrctl collection --create films ". And now if we make any further changes to the schema.xml file we can reload the collection using the command "solrctlcollection --reload films".
+
+The following are the corresponding screenshots.
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-25%20at%203.41.14%20PM.png)
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-25%20at%204.59.31%20PM.png)
+
+This is the screenshot of the schema file where we have added fields related to films dataset.
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%206.49.40%20PM.png)
+
+This is the screenshot of solr webpage where we can add data to the collection. 
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%207.51.52%20PM.png)
+
+i. Keyword Matching
+
+A query to display all the movies which belongs to the genre 'Musical'. 
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%208.18.56%20PM.png)
+
+A query to display all the movies which are directed by 'Michael Davis'.
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%208.21.23%20PM.png)
+
+ii. Wildcard Matching
+
+A query to display all the movie names which start with 'The'.
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.12.42%20PM.png)
+
+iii. Proximity Matching
+
+A query to display all the names of the movies which contains words 'and', 'of'.
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.16.15%20PM.png)
+
+iv. Range Searches
+
+A query to display the movies which are released in between 2005-04-24 and 2006-11-30.
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%208.11.42%20PM.png)
+
+v. Fuzzy logic
+
+A query to display the names of the movies which contain words rhyming to the word 'Band'.
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.24.19%20PM.png)
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.24.36%20PM.png)
+
+2. Execute any 5 queries on the books dataset. 
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.43.32%20PM.png)
+
+i.
+
+https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.45.25%20PM.png
+
+ii.
+
+https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.52.41%20PM.png
+
+iii.
+
+https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.57.45%20PM.png
+
+iv.
+
+https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.50.24%20PM.png
+
+v.
+
+https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.59.09%20PM.png
+
+vi.
+
+https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-25%20at%2012.16.54%20AM.png
+
+
+
+
+
+
+
+
+
+
+
 
 
