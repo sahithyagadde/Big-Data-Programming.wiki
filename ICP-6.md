@@ -71,25 +71,37 @@ A query to display the names of the movies which contain words rhyming to the wo
 
 i.
 
+Query to display all the books written by the author 'George R.R. Martin'.
+
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.45.25%20PM.png)
 
 ii.
+
+Query to display all the books which are of the genre science fiction but not fantasy.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.52.41%20PM.png)
 
 iii.
 
+Query to display all the names of the books which contains words 'a' and 'of'.
+
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.57.45%20PM.png)
 
 iv.
+
+Query to display all the books which are in the price range 5.99$ to 6.99$.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.50.24%20PM.png)
 
 v.
 
+Query to display the author of the book 'Game of Thrones'.
+
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-24%20at%2011.59.09%20PM.png)
 
 vi.
+
+Query to display the names of the series starting with 'the' or 'The'.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-6/Documentation/Screen%20Shot%202020-06-25%20at%2012.16.54%20AM.png)
 
