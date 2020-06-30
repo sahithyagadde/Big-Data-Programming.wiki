@@ -45,4 +45,30 @@ With the command "create keyspace keyspacename with replication={'class':'Simple
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-7/Screen%20Shot%202020-06-29%20at%2010.43.09%20PM.png)
 
+## Bonus
+
+We have created a new table with the name 'Books' in the same keyspace.
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-7/Screen%20Shot%202020-06-30%20at%204.04.58%20PM.png)
+
+1. Display the title and category of the books written by 'Tom Jones'.
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-7/Screen%20Shot%202020-06-30%20at%204.05.07%20PM.png)
+
+2. Display the tile, author, category and publisher details of all the books.
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-7/Screen%20Shot%202020-06-30%20at%204.07.15%20PM.png)
+
+3. Drop a column 'number_pages' from the table.
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-7/Screen%20Shot%202020-06-30%20at%204.10.27%20PM.png)
+
+4. Display the details of all the books published by 'Penguin'.
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-7/Screen%20Shot%202020-06-30%20at%204.13.12%20PM.png)
+
+5. Update the published date of a book whose book id is '4'.
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-7/Screen%20Shot%202020-06-30%20at%204.16.52%20PM.png)
+
 
