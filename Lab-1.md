@@ -74,7 +74,7 @@ Load data into the table.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.18.32%20PM.png)
 
-3. To display the details of all the superheroes who are in the height range 0 – 100.
+3. To display the details of all the male superheroes who are in the height range 0 – 100 and who dont have black eyes.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.18.56%20PM.png)
 
