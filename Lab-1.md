@@ -6,51 +6,49 @@
 
 First we have created a table with the name heroes and loaded data into it from the csv file in the local storage.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.26.55%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%208.19.15%20PM.png)
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%208.18.57%20PM.png)
 
 1. Query to display the average weight of male superheroes.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.30.06%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%207.43.38%20PM.png)
 
 2. To display the name of the superhero and the sum of their heights and group by name.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.27.28%20PM.png)
-
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.27.48%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%207.45.19%20PM.png)
 
 3. To display a substring of the name column and the corresponding gender of the superhero.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.29.04%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%207.46.45%20PM.png)
 
 4. To display unique names of the superheroes.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.29.13%20PM.png)
-
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.29.32%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%207.47.50%20PM.png)
 
 5. Query to concatenate the hair color and the height of the superhero.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.30.22%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%207.48.52%20PM.png)
 
-6. To display superhero id and the publisher where publisher name is of the pattern Dark Horse Comics.
+6. To display the data which is not correct or valid.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.28.12%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%208.26.45%20PM.png)
 
-7. To display the max weight.
+7. To display publisher, name of the superhero and race from the dataset where the name of the publisher contains DC.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.28.28%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%207.53.57%20PM.png)
 
-8. To check if there is a superhero who is a male with id 12.
+8. To display the count of gender in each race.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.28.37%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%207.56.21%20PM.png)
 
 9. To display the count of females who have a hair color blond.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.28.53%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%208.00.35%20PM.png)
 
 10. Query to display the publisher with hair color black.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.29.53%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%208.02.38%20PM.png)
 
 ### Solr
 
