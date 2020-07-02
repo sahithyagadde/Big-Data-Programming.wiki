@@ -84,7 +84,7 @@ Load data into the table.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.19.38%20PM.png)
 
-6. To display all the details which has words rhyming with the word blue.
+6. To display all the details which has words similar to the word blue.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.19.57%20PM.png)
 
