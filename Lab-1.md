@@ -4,7 +4,7 @@
 
 ### Hive
 
-First we have created a table with the name heroes and loaded data into it from the csv file in the local storage.
+First we have created a table with the name superheroes1 and loaded data into it from the csv file in the local storage.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%208.19.15%20PM.png)
 
