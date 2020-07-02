@@ -2,6 +2,8 @@
 
 # Lab 1
 
+### 
+
 ### Hive
 
 First we have created a table with the name superheroes1 and loaded data into it from the csv file in the local storage.
