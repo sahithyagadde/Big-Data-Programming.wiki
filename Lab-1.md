@@ -48,21 +48,21 @@ First we have created a table with the name heroes and loaded data into it from 
 
 10. Query to display the publisher with hair color black.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%208.02.38%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%208.35.44%20PM.png)
 
 ### Solr
 
 First we will create instance directory and collections with the name superhero.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.17.32%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%206.46.53%20PM.png)
 
 Now we will add the required fields into schema.xml file.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.17.53%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%206.46.38%20PM.png)
 
 Load data into the table.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.18.09%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%206.46.21%20PM.png)
 
 1. To display the names of the superheroes with no hair.
 
@@ -72,7 +72,7 @@ Load data into the table.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.18.32%20PM.png)
 
-3. To display the details of all the male superheroes who are in the height range 0 – 100 and who dont have black eyes.
+3. To display the details of all the male superheroes who are in the height range 0 – 100 and who don't have black eyes.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.18.56%20PM.png)
 
@@ -88,9 +88,9 @@ Load data into the table.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.19.57%20PM.png)
 
-7. To display the description of the query
+7. To display the details of all the superheroes whose height and weight is same.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%204.07.19%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%207.35.54%20PM.png)
 
 8. To filter the details in ascending order.
 
