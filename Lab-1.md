@@ -2,7 +2,7 @@
 
 # Lab 1
 
-### Question 1) 
+### Question 1
 
 Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Hadoop.
 
@@ -24,9 +24,7 @@ The reducer class groups the data based on the key values and their list of (val
 
 [WIKI link of teammate for Question 1](https://github.com/Sbhavyarao/BigDataProgramming/wiki/Lab1)
 
-
-
-### Question 2) 
+### Question 2
 
 Implement MapReduce algorithm to perform analysis on YouTube dataset. Using dataset perform some Analysis and draw out some insights like what are the top 10 rated videos on YouTube, who uploaded the most number of videos.
 
@@ -86,6 +84,8 @@ The project was then compiled into a JAR file and was executed using the hadoop 
 Visualizing the output using HUE:
 
 ![](https://github.com/bharaniy/BigDataProgramming/blob/master/Project-Exam/Documentation/top10videos_hue.PNG)
+
+[WIKI link of teammate for Question 2](https://github.com/bharaniy/BigDataProgramming/wiki/Project-based-Exam-1)
 
 ### Question 3
 
@@ -190,3 +190,5 @@ Load data into the table.
 10. To display all the female superheroes who are humans with an eye color blue.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%203.18.46%20PM.png)
+
+[WIKI link of teammate for Question 3.2](https://github.com/AneeshAnne/BDP/wiki/LAB1)
