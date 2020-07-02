@@ -44,11 +44,11 @@ First we have created a table with the name heroes and loaded data into it from 
 
 9. To display the count of females who have a hair color blond.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%208.00.35%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%208.35.44%20PM.png)
 
 10. Query to display the publisher with hair color black.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%208.35.44%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-1/Screen%20Shot%202020-07-01%20at%208.02.38%20PM.png)
 
 ### Solr
 
