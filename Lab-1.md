@@ -6,20 +6,24 @@
 
 Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Hadoop.
 
-We first take a list ofa persons friends list. The friend's list is sent sorted to the friends of two persons in the alphabetical order. While mapping, the two friends are the key and their mutual friends are considered as a value pair. The reducer output would be the friends sorted in the alphabetical order.
+First we will take some persons from the friends list. Then the filtered friend's list is sent to two of the friends in the alphabetical order. Here the two friends are the key and their mutual friends are considered as a value pair in the mapper. In reducer, output is the list of friends sorted in the alphabetical order.
+
 Every line will be distributed to cluster and each line will be an argument to a mapper during the split phase.
-The mapper class reads the input from main and splist the lines of input with delimiter “=>” and saves it into an array of type string.
+
+The mapper class reads the input from main and splits the lines of input with delimiter “=>” and saves it into an array of type string.
 
 ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Lab1/c2.PNG)
 
-The reducer class groups the data based on the key values and their list of (value)friends,and reduces to find the mutual friends of (A,B).
+The reducer class groups the data based on the key values and their list of (value)friends, and reduces to find the mutual friends of (A,B).
 
 ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Lab1/c3.PNG)
 
 ### Input:
+
 ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Lab1/2.PNG)
 
 ### Output:
+
 ![](https://github.com/Sbhavyarao/BigDataProgramming/blob/master/Lab1/4.PNG)
 
 [WIKI link of teammate for Question 1](https://github.com/Sbhavyarao/BigDataProgramming/wiki/Lab1)
@@ -28,7 +32,8 @@ The reducer class groups the data based on the key values and their list of (val
 
 Implement MapReduce algorithm to perform analysis on YouTube dataset. Using dataset perform some Analysis and draw out some insights like what are the top 10 rated videos on YouTube, who uploaded the most number of videos.
 
-Firstly, an directory in hadoop was created using the -mkdir command, called 'input'. We put the input dataset in that folder using the -put command.
+First, a directory is created in hadoop using the -mkdir command. 
+
 ![](https://github.com/bharaniy/BigDataProgramming/blob/master/Project-Exam/Documentation/put_youtube.PNG)
 The dataset contains the following columns:
 
@@ -46,25 +51,32 @@ The dataset contains the following columns:
 A java project was created, during which external JARs of Hadoop and client were added to the project.
 
 ### Top 5 categories with maximum number of videos uploaded:
+
 A class called youtube1 was created to implement the above functionality.
+
 Mapper class:
+
 We take the tab separated data, and map each category to value of 1. The records without the required category field were filtered out.
 
 ![](https://github.com/bharaniy/BigDataProgramming/blob/master/Project-Exam/Documentation/2_mapper.PNG)
 
 Reducer class:
+
 A dynamic array list was created and the function is to add on to the list for the specified category. The total number of videos in the same category were counted, and then category and count were added to the list in order with addToArrayList method. If the number of items in list were less than 5, new item was added else, the category with the least amount of videos was replaced with the new entry.
 
 ![](https://github.com/bharaniy/BigDataProgramming/blob/master/Project-Exam/Documentation/2_redcuer.PNG)
 
 ### Output:
+
 ![](https://github.com/bharaniy/BigDataProgramming/blob/master/Project-Exam/Documentation/hue_output1.PNG)
+
 ### Top 10 rated videos:
 
 A class called youtube2 was created to implement the Map Reduce functionality.
 In the youtube2 class, it had a mapper class, a reducer class and a main class.
 
 Mapper Class:
+
 In the mapper class, we map video ID which is our unique identifier to the value which is rating and passed on to the reducer. Any row without a rating was not passed to the reducer.
 
 ![](https://github.com/bharaniy/BigDataProgramming/blob/master/Project-Exam/Documentation/1_reducer.PNG)
