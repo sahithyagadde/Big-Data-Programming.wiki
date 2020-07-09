@@ -4,6 +4,8 @@
 
 ### Configurations
 
+Add required library dependencies to the build.sbt file.
+
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-9/Documentation/Screen%20Shot%202020-07-09%20at%2012.16.35%20PM.png)
 
 ### 1. K- Means Clustering Algorithm
@@ -24,7 +26,7 @@ Output:
 
 ### 2. Merge Sort Algorithm
 
-
+It works on the principle of Divide and Conquer. Merge sort repeatedly breaks down a list into several sublists until each sublist consists of a single element and merging those sublists in a manner that results into a sorted list.
 
 Code:
 
@@ -39,6 +41,8 @@ Output:
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-9/Documentation/Screen%20Shot%202020-07-09%20at%2011.41.58%20AM.png)
 
 ### 3. Depth First Search
+
+The Depth First Search (DFS) is an algorithm for traversing or searching tree or graph data structures which uses the idea of backtracking. It explores all the nodes by going forward if possible or uses backtracking.
 
 Code:
 
