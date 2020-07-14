@@ -12,7 +12,7 @@ Input CSV File
 
 2. Save data to file.
 
-### Input Code:
+### Code:
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-10/Documentation/Screen%20Shot%202020-07-14%20at%201.23.19%20PM.png)
 
