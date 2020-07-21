@@ -88,13 +88,15 @@ This code is for finding the motif.
 
 12.Apply Stateful Queries. 
 
+This code is to find the motif by carrying state along the path.
+
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-12/Documentation/22.png)
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-12/Documentation/23.png)
 
 13.Subgraphs with a condition.
 
-This is the code to retrieve all the data 
+This is the code to retrieve all the data which has trip duration greater than 932.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-12/Documentation/24.png)
 
