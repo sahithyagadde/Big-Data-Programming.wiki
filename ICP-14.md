@@ -6,7 +6,7 @@
 
 This is the screenshot of the dataset which is used in the classification.
 
-![](![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-14/Documentation/Screen%20Shot%202020-07-27%20at%2011.55.12%20PM.png))
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/ICP-14/Documentation/Screen%20Shot%202020-07-27%20at%2011.55.12%20PM.png)
 
 **a. Naïve Bayes**
 
