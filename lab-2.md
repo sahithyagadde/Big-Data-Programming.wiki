@@ -10,7 +10,13 @@ Then we have created a data frame and loading the dataset.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%207.14.06%20PM.png)
 
+The following are the 12 SQL queries on data frames.
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.16.55%20PM.png)
+
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.17.03%20PM.png)
+
+The following are the queries in Spark RDD's and Spark data frames.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.18.51%20PM.png)
 
