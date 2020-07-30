@@ -95,7 +95,7 @@ This is the output for displaying the Away Team Name and their stage by Years, s
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.21.55%20PM.png)
 
-This is the screenshot of all the details of the countries with highest number of goals and displaying the details of the winner in the year 2006.
+This is the screenshot of the data and displaying the details of the winner in the year 2006.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.22.06%20PM.png)
 
