@@ -32,57 +32,59 @@ These are the output screenshots of the schema of the three data frames.
 
 This is the output for displaying the names of the winner along with the name of the country and the year in which they have won.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.20.16%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.20.03%20PM.png)
 
 This is the output for displaying the number of teams qualified and the matches played by the country BRAZIL.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.20.24%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.20.16%20PM.png)
 
 This is the output for displaying the cities that hosted highest world cup matches.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.20.32%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.20.24%20PM.png)
 
 This is the output for displaying the teams with the most world cup final victories.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.20.49%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.20.32%20PM.png)
 
 This is the output for displaying the Finalists in the year 1934
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.20.57%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.20.49%20PM.png)
 
 This is the output for displaying the matches which are held by the coach CAUDRON Raoul (FRA)
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.21.08%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.20.57%20PM.png)
 
 This is the output for displaying the number of matches which are held in the san siro stadium in the year 1934.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.21.15%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.21.08%20PM.png)
 
 This is the output for displaying the total number of matches which are held in Estadio Centenario stadium
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.21.23%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.21.15%20PM.png)
 
 This is the output for displaying the country and the count of the number times world cup is hosted by each country.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.21.34%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.21.23%20PM.png)
 
 This is the output for displaying the Stadium and the number of times world cup is hosted.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.21.41%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.21.34%20PM.png)
 
 This is the output for displaying the name of the player where position= GK
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.21.49%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.21.41%20PM.png)
 
 This is the output for displaying the Name of the home team, year and their stage by Years
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.21.55%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.21.49%20PM.png)
 
 This is the output for displaying the Away Team Name and their stage by Years, stage and Away Team Name.
 
-![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.22.06%20PM.png)
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.21.55%20PM.png)
 
 This is the screenshot of the data in the RDD
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.22.06%20PM.png)
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.22.17%20PM.png)
 
