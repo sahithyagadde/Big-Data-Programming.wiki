@@ -86,11 +86,11 @@ This is the screenshot of all the details of the countries with highest number o
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.22.06%20PM.png)
 
-This is the output screenshot of displaying the details when the winner is Italy in all the years using Data frame.
+This is the output screenshot of displaying the details of the winner in the year 2006 using data frame.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.22.17%20PM.png)
 
-
+This is the output for displaying the details of the winner in the year 2006 using Spark SQL.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.22.24%20PM.png)
 
