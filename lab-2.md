@@ -106,29 +106,33 @@ This is the output for displaying details of the winner, year when the qualified
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.22.58%20PM.png)
 
-This is the output for displaying the filtered output where the name of the country and the Fourth position is same using RDD.
+
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.23.06%20PM.png)
 
-
+This is the output for displaying the filtered output where the name of the country and the Fourth position is same using RDD.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.23.13%20PM.png)
 
-
+This is the output for displaying the filtered output where the name of the country and the Fourth position is same using Data frame.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.23.19%20PM.png)
 
-This is the output for displaying the filtered output where the name of the country and the Fourth position is same using Data frames.
+This is the output for displaying the filtered output where the name of the country and the Fourth position is same using Spark SQL.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.23.26%20PM.png)
 
-Output for displaying the maximum matches played in the world cup using RDD.
+This is the output for displaying the filtered output where the name of the country and the Fourth position is same using Data frames.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.23.35%20PM.png)
 
-Output for displaying the maximum matches played in the world cup using Data frame.
+Output for displaying the maximum matches played in the world cup using RDD.
 
 ![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.23.49%20PM.png)
+
+Output for displaying the maximum matches played in the world cup using Data Frame.
+
+![](https://github.com/sahithyagadde/Big-Data-Programming/blob/master/lab-2/Documentation/Screen%20Shot%202020-07-29%20at%209.24.04%20PM.png)
 
 Output for displaying the maximum matches played in the world cup using Spark SQL.
 
